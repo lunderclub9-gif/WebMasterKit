@@ -1,0 +1,16 @@
+{
+  "name": "WebMasterKit",
+  "short_name": "WebMasterKit",
+  "description": "Free online SEO, developer, data conversion, and text tools processed locally in the browser.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B0B0D",
+  "theme_color": "#9E2A3B",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

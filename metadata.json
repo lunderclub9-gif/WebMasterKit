@@ -1,0 +1,6 @@
+{
+  "name": "WebMasterKit",
+  "description": "Free online tools for developers, website owners, and creators. 100% browser-based SEO, formatting, conversion, and text utilities with zero sign-up required.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

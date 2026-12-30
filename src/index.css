@@ -1,0 +1,109 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-canvas: #f5f4f6;
+  --bg-surface: #ffffff;
+  --bg-elevated: #eceaef;
+  --bg-subtle: #e5e2e8;
+  --border-subtle: #d6d2da;
+  --border-strong: #bdb7c4;
+  --text-primary: #17151a;
+  --text-secondary: #4e4954;
+  --text-muted: #676170;
+  --accent: #8c2334;
+  --accent-hover: #711a28;
+  --accent-soft: #f6eaec;
+  --accent-text: #ffffff;
+  --accent-ring: rgba(140, 35, 52, 0.35);
+  --status-ok: #15803d;
+  --status-ok-bg: #eef7f0;
+  --status-warn: #a16207;
+  --status-warn-bg: #fdf6e7;
+  --status-err: #b91c1c;
+  --status-err-bg: #fdefef;
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.dark {
+  --bg-canvas: #0b0b0e;
+  --bg-surface: #131318;
+  --bg-elevated: #1a1a21;
+  --bg-subtle: #23232c;
+  --border-subtle: #272731;
+  --border-strong: #3a3946;
+  --text-primary: #f2f1f4;
+  --text-secondary: #b7b4c0;
+  --text-muted: #8b8896;
+  --accent: #a62c40;
+  --accent-hover: #bf364d;
+  --accent-soft: #261419;
+  --accent-text: #ffffff;
+  --accent-ring: rgba(191, 54, 77, 0.45);
+  --status-ok: #4ade80;
+  --status-ok-bg: #102418;
+  --status-warn: #facc15;
+  --status-warn-bg: #241f0e;
+  --status-err: #f87171;
+  --status-err-bg: #291315;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    scroll-behavior: smooth;
+  }
+
+  .dark html,
+  html.dark body {
+    letter-spacing: 0.006em;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  code,
+  pre,
+  textarea.font-mono,
+  input.font-mono,
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible {
+    outline: 2px solid var(--accent-ring);
+    outline-offset: 2px;
+  }
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

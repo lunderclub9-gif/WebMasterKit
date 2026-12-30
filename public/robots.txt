@@ -1,0 +1,7 @@
+# WebMasterKit robots.txt
+# Note: robots.txt guides compliant crawlers; it is not a security mechanism.
+User-agent: *
+Allow: /
+
+# Update Sitemap URL to your production custom domain before submitting to Search Console.
+Sitemap: /sitemap.xml

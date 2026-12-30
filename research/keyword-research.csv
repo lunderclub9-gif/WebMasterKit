@@ -1,0 +1,56 @@
+Keyword,Language,Target Country,Search Intent,Monthly Search Volume,Keyword Difficulty,CPC,Data Source,Date Collected,Competing Websites,Recommended Tool or Page,Development Priority
+json formatter,en,US,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,jsonformatter.org; jsonlint.com,/tools/json-formatter,High
+json validator,en,US,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,jsonlint.com; jsonformatter.org,/tools/json-formatter,High
+json minifier,en,US,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,jsonformatter.org,/tools/json-formatter,High
+formateur json en ligne,fr,France,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,jsonformatter.org,/tools/json-formatter,High
+validateur json gratuit,fr,France,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,jsonlint.com,/tools/json-formatter,High
+json formatter free,en,Algeria,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,jsonformatter.org,/tools/json-formatter,High
+yaml to json converter,en,US,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,jsonformatter.org,/tools/yaml-json-converter,High
+json to yaml converter,en,US,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,jsonformatter.org,/tools/yaml-json-converter,High
+convertir yaml en json,fr,France,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,jsonformatter.org,/tools/yaml-json-converter,Medium
+convertir json en yaml,fr,Algeria,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,jsonformatter.org,/tools/yaml-json-converter,Medium
+csv to json converter,en,US,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,jsonformatter.org; freeconvert.com,/tools/csv-json-converter,High
+json to csv converter,en,US,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,freeconvert.com; jsonformatter.org,/tools/csv-json-converter,High
+convertir csv en json,fr,France,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,freeconvert.com,/tools/csv-json-converter,High
+convertir json en csv gratuit,fr,Algeria,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,freeconvert.com,/tools/csv-json-converter,Medium
+base64 encode decode,en,US,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various dev utilities,/tools/base64-codec,High
+base64 utf8 decoder,en,US,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various dev utilities,/tools/base64-codec,Medium
+encoder decoder base64,fr,France,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various dev utilities,/tools/base64-codec,High
+base64 encoder online,en,Algeria,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various dev utilities,/tools/base64-codec,Medium
+url encoder decoder,en,US,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various dev utilities,/tools/url-codec,High
+url decode online unicode,en,US,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various dev utilities,/tools/url-codec,Medium
+encodage url en ligne,fr,France,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various dev utilities,/tools/url-codec,Medium
+url encoder free,en,Algeria,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various dev utilities,/tools/url-codec,Medium
+regex tester online,en,US,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various regex tools,/tools/regex-tester,High
+javascript regex tester groups,en,US,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various regex tools,/tools/regex-tester,Medium
+testeur regex en ligne,fr,France,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various regex tools,/tools/regex-tester,High
+testeur regex gratuit,fr,Algeria,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various regex tools,/tools/regex-tester,Medium
+html formatter online,en,US,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various formatter sites,/tools/html-formatter,Medium
+html minifier free,en,US,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various formatter sites,/tools/html-formatter,Medium
+formater html en ligne,fr,France,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various formatter sites,/tools/html-formatter,Medium
+css formatter and minifier,en,US,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various formatter sites,/tools/css-formatter,Medium
+minifier css en ligne,fr,France,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various formatter sites,/tools/css-formatter,Medium
+css beautifier free,en,Algeria,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various formatter sites,/tools/css-formatter,Low
+html entity encoder decoder,en,US,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various dev utilities,/tools/html-entities,Medium
+convertisseur entites html,fr,France,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various dev utilities,/tools/html-entities,Low
+word counter online,en,US,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various text tools,/tools/word-counter,High
+character counter with spaces,en,US,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various text tools,/tools/word-counter,High
+compteur de mots en ligne,fr,France,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various text tools,/tools/word-counter,High
+compteur de caracteres gratuit,fr,Algeria,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various text tools,/tools/word-counter,High
+slug generator online,en,US,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various SEO tools,/tools/slug-generator,High
+generateur slug url accents,fr,France,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various SEO tools,/tools/slug-generator,High
+generateur de slug gratuit,fr,Algeria,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various SEO tools,/tools/slug-generator,Medium
+meta tag generator seo,en,US,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various SEO tools,/tools/meta-tag-generator,High
+generateur balises meta seo,fr,France,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various SEO tools,/tools/meta-tag-generator,High
+meta tags generator free,en,Algeria,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various SEO tools,/tools/meta-tag-generator,Medium
+open graph preview tool,en,US,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various SEO tools,/tools/open-graph-preview,Medium
+apercu open graph gratuit,fr,France,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various SEO tools,/tools/open-graph-preview,Medium
+robots.txt generator,en,US,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various SEO tools,/tools/robots-txt-generator,High
+generateur robots.txt seo,fr,France,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various SEO tools,/tools/robots-txt-generator,Medium
+xml sitemap generator free,en,US,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various SEO tools,/tools/xml-sitemap-generator,High
+generateur sitemap xml gratuit,fr,France,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various SEO tools,/tools/xml-sitemap-generator,High
+sitemap xml generator online,en,Algeria,Transactional/Tool,Not available,Not available,Not available,Google Search observation,2026-12-30,Various SEO tools,/tools/xml-sitemap-generator,Medium
+how to prevent catastrophic backtracking regex,en,US,Informational,Not available,Not available,Not available,Google Search observation,2026-12-30,Various dev blogs,/tools/regex-tester,Low
+static site technical seo checklist,en,US,Informational,Not available,Not available,Not available,Google Search observation,2026-12-30,Various SEO guides,/guides,Medium
+checklist seo technique site statique,fr,France,Informational,Not available,Not available,Not available,Google Search observation,2026-12-30,Various SEO guides,/guides,Medium
+local first developer tools privacy,en,US,Informational,Not available,Not available,Not available,Google Search observation,2026-12-30,Various dev blogs,/guides,Low
